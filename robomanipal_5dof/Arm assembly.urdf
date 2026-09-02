@@ -1,0 +1,698 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="Arm assembly">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.044326 0.086827 0.039739"
+        rpy="0 0 0" />
+      <mass
+        value="0.5452" />
+      <inertia
+        ixx="0.0024328"
+        ixy="-1.5708E-11"
+        ixz="-3.9436E-07"
+        iyy="0.0024367"
+        iyz="2.4788E-12"
+        izz="0.0047783" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="Link1">
+    <inertial>
+      <origin
+        xyz="0.010467 0.013004 0.088751"
+        rpy="0 0 0" />
+      <mass
+        value="0.27112" />
+      <inertia
+        ixx="0.00049452"
+        ixy="7.7145E-05"
+        ixz="-1.0909E-05"
+        iyy="0.00052665"
+        iyz="-1.3229E-05"
+        izz="0.00027559" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.62745 0.62745 0.62745 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Joint1"
+    type="continuous">
+    <origin
+      xyz="0.0449004801259557 0.0868267150046267 0.0637999999999999"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="Link1" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="Link2">
+    <inertial>
+      <origin
+        xyz="-0.061869 0.075104 0.20824"
+        rpy="0 0 0" />
+      <mass
+        value="0.61536" />
+      <inertia
+        ixx="0.0046107"
+        ixy="0.00049401"
+        ixz="0.0014268"
+        iyy="0.0049442"
+        iyz="-0.00098735"
+        izz="0.0013495" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Link2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.6 0.6 0.6 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Link2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Joint2"
+    type="continuous">
+    <origin
+      xyz="0.0493654257105637 0.0629674380302429 0.096866312640014"
+      rpy="0 0 0" />
+    <parent
+      link="Link1" />
+    <child
+      link="Link2" />
+    <axis
+      xyz="-0.630262183348092 -0.776382367291591 0" />
+    <limit
+      lower="3"
+      upper="-6"
+      effort="10"
+      velocity="1" />
+  </joint>
+  <link
+    name="Link3">
+    <inertial>
+      <origin
+        xyz="-0.06342 -0.06045 0.144"
+        rpy="0 0 0" />
+      <mass
+        value="0.467" />
+      <inertia
+        ixx="0.0072067"
+        ixy="8.0524E-05"
+        ixz="0.00024356"
+        iyy="0.0072032"
+        iyz="-0.00050382"
+        izz="0.00064893" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Link3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.62745 0.62745 0.62745 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Link3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Joint3"
+    type="continuous">
+    <origin
+      xyz="-0.103732424565314 0.113189876654373 0.329398520337856"
+      rpy="0 0 0" />
+    <parent
+      link="Link2" />
+    <child
+      link="Link3" />
+    <axis
+      xyz="-0.630262183347273 -0.776382367292257 0" />
+  </joint>
+  <link
+    name="Link4">
+    <inertial>
+      <origin
+        xyz="0.054018 0.074579 0.0044181"
+        rpy="0 0 0" />
+      <mass
+        value="0.40628" />
+      <inertia
+        ixx="0.00076078"
+        ixy="-7.6854E-05"
+        ixz="-3.384E-05"
+        iyy="0.00061367"
+        iyz="-3.5534E-05"
+        izz="0.00077657" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Link4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.62745 0.62745 0.62745 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Link4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Joint4"
+    type="continuous">
+    <origin
+      xyz="-0.0306704345159941 -0.00730256793120321 0.248759002564197"
+      rpy="0 0 0" />
+    <parent
+      link="Link3" />
+    <child
+      link="Link4" />
+    <axis
+      xyz="0.630262183347272 0.776382367292258 0" />
+  </joint>
+  <link
+    name="Link5">
+    <inertial>
+      <origin
+        xyz="-0.046605 0.037704 0.05125"
+        rpy="0 0 0" />
+      <mass
+        value="0.25255" />
+      <inertia
+        ixx="0.00028322"
+        ixy="-5.0632E-05"
+        ixz="-4.1197E-05"
+        iyy="0.00025897"
+        iyz="3.6631E-05"
+        izz="0.00031054" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Link5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.62745 0.62745 0.62745 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Link5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Joint5"
+    type="continuous">
+    <origin
+      xyz="0.0451108574413477 0.146278866291653 0.0498156970108239"
+      rpy="0 0 0" />
+    <parent
+      link="Link4" />
+    <child
+      link="Link5" />
+    <axis
+      xyz="0.585345065095927 -0.475179337246353 -0.656944253511637" />
+  </joint>
+  <link
+    name="Gripper">
+    <inertial>
+      <origin
+        xyz="-0.093409 0.10004 0.11443"
+        rpy="0 0 0" />
+      <mass
+        value="0.010435" />
+      <inertia
+        ixx="1.5973E-06"
+        ixy="1.2207E-08"
+        ixz="-4.4667E-08"
+        iyy="1.4241E-06"
+        iyz="-4.2738E-07"
+        izz="1.1977E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Gripper.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.62745 0.62745 0.62745 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Gripper.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Jaw"
+    type="prismatic">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="Link5" />
+    <child
+      link="Gripper" />
+    <axis
+      xyz="0.604079826118441 0.79603880006195 -0.0375472032599586" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="Gripper2">
+    <inertial>
+      <origin
+        xyz="-0.11445 0.067851 0.11884"
+        rpy="0 0 0" />
+      <mass
+        value="0.010435" />
+      <inertia
+        ixx="9.3972E-07"
+        ixy="1.0993E-07"
+        ixz="1.6137E-07"
+        iyy="1.7365E-06"
+        iyz="-8.2135E-08"
+        izz="1.6032E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Gripper2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.62745 0.62745 0.62745 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Gripper2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Jaw2"
+    type="prismatic">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="Link5" />
+    <child
+      link="Gripper2" />
+    <axis
+      xyz="0.604079826118441 0.79603880006195 -0.0375472032599586" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="Servo6">
+    <inertial>
+      <origin
+        xyz="-0.090605 0.05969 0.091234"
+        rpy="0 0 0" />
+      <mass
+        value="0.0566" />
+      <inertia
+        ixx="6.7468E-06"
+        ixy="-1.0393E-06"
+        ixz="-1.1888E-06"
+        iyy="6.3087E-06"
+        iyz="1.0232E-06"
+        izz="7.1598E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Servo6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.62745 0.62745 0.62745 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Servo6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="S6"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="Link5" />
+    <child
+      link="Servo6" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="Servo5">
+    <inertial>
+      <origin
+        xyz="0.038775 -0.024837 -0.04034"
+        rpy="0 0 0" />
+      <mass
+        value="0.0566" />
+      <inertia
+        ixx="1.0331E-05"
+        ixy="-2.5954E-06"
+        ixz="2.4118E-07"
+        iyy="9.2406E-06"
+        iyz="-1.9579E-07"
+        izz="1.2524E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Servo5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89412 0.89412 0.89412 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Servo5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="S5"
+    type="fixed">
+    <origin
+      xyz="0.0451108574413477 0.146278866291653 0.0498156970108239"
+      rpy="0 0 0" />
+    <parent
+      link="Link4" />
+    <child
+      link="Servo5" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="Servo4">
+    <inertial>
+      <origin
+        xyz="-0.035011 -0.043386 -0.0053534"
+        rpy="0 0 0" />
+      <mass
+        value="0.0566" />
+      <inertia
+        ixx="1.017E-05"
+        ixy="-2.4648E-06"
+        ixz="-3.7379E-08"
+        iyy="9.1345E-06"
+        iyz="3.0344E-08"
+        izz="1.279E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Servo4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89412 0.89412 0.89412 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Servo4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="S4"
+    type="fixed">
+    <origin
+      xyz="-0.0306704345159941 -0.00730256793120321 0.248759002564197"
+      rpy="0 0 0" />
+    <parent
+      link="Link3" />
+    <child
+      link="Servo4" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="Servo3">
+    <inertial>
+      <origin
+        xyz="0.01695 0.022039 -5.5592E-06"
+        rpy="0 0 0" />
+      <mass
+        value="0.40" />
+      <inertia
+        ixx="1.8731E-05"
+        ixy="4.278E-06"
+        ixz="-1.2789E-08"
+        iyy="2.0475E-05"
+        iyz="1.5232E-08"
+        izz="1.4378E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Servo3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Servo3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="S3"
+    type="fixed">
+    <origin
+      xyz="-0.103732424565314 0.113189876654373 0.329398520337856"
+      rpy="0 0 0" />
+    <parent
+      link="Link2" />
+    <child
+      link="Servo3" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="Servo2">
+    <inertial>
+      <origin
+        xyz="-0.037917 -0.048865 -0.011476"
+        rpy="0 0 0" />
+      <mass
+        value="0.0566" />
+      <inertia
+        ixx="9.3013E-06"
+        ixy="6.3736E-07"
+        ixz="2.0617E-08"
+        iyy="9.5691E-06"
+        iyz="2.5412E-08"
+        izz="3.6354E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Servo2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Arm assembly/meshes/Servo2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="S2"
+    type="fixed">
+    <origin
+      xyz="0.0493654257105637 0.0629674380302429 0.096866312640014"
+      rpy="0 0 0" />
+    <parent
+      link="Link1" />
+    <child
+      link="Servo2" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+</robot>
